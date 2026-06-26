@@ -1,0 +1,1557 @@
+Manifest-Version: 1.0
+Bundle-Description: Microsoft JDBC Driver for SQL Server.
+Automatic-Module-Name: com.microsoft.sqlserver.jdbc
+Bundle-License: http://www.opensource.org/licenses/mit-license.php
+Bundle-SymbolicName: com.microsoft.sqlserver.mssql-jdbc
+Built-By: ContainerAdministrator
+Bnd-LastModified: 1773385837474
+Bundle-ManifestVersion: 2
+Bundle-Vendor: Microsoft Corporation
+Import-Package: com.azure.core.credential;resolution:=optional,com.azu
+ re.core.http;resolution:=optional,com.azure.core.http.policy;resoluti
+ on:=optional,com.azure.core.util;resolution:=optional,com.azure.ident
+ ity;resolution:=optional,com.azure.security.keyvault.keys;resolution:
+ =optional,com.azure.security.keyvault.keys.cryptography;resolution:=o
+ ptional,com.azure.security.keyvault.keys.cryptography.models;resoluti
+ on:=optional,com.azure.security.keyvault.keys.models;resolution:=opti
+ onal,com.google.gson;resolution:=optional;version="[2.11,3)",com.ibm.
+ security.auth.module;resolution:=optional,com.microsoft.aad.msal4j;re
+ solution:=optional;version="[1.23,2)",com.microsoft.sqlserver.jdbc.da
+ taclassification,com.sun.security.auth.module;resolution:=optional,ja
+ vax.crypto,javax.crypto.spec,javax.naming,javax.naming.directory,java
+ x.naming.ldap,javax.naming.spi,javax.net,javax.net.ssl,javax.security
+ .auth,javax.security.auth.callback,javax.security.auth.kerberos,javax
+ .security.auth.login,javax.security.auth.x500,javax.sql,javax.transac
+ tion.xa,javax.xml.parsers,javax.xml.stream,javax.xml.transform,javax.
+ xml.transform.dom,javax.xml.transform.sax,javax.xml.transform.stax,ja
+ vax.xml.transform.stream,jdk.net;resolution:=optional,org.antlr.v4.ru
+ ntime;resolution:=optional;version="[4.9,5)",org.antlr.v4.runtime.atn
+ ;resolution:=optional;version="[4.9,5)",org.antlr.v4.runtime.dfa;reso
+ lution:=optional;version="[4.9,5)",org.bouncycastle.jce.provider;reso
+ lution:=optional;version="[1.79,2)",org.bouncycastle.openssl;resoluti
+ on:=optional;version="[1.79,2)",org.bouncycastle.openssl.jcajce;resol
+ ution:=optional;version="[1.79,2)",org.ietf.jgss,org.osgi.framework;v
+ ersion="[1.8,2)",org.osgi.service.jdbc;version="[1.1,2)",org.w3c.dom,
+ org.xml.sax,reactor.core.publisher;resolution:=optional;version="[3.7
+ ,4)"
+Require-Capability: osgi.ee;filter:="(&(osgi.ee=JavaSE)(version=11))"
+Tool: Bnd-5.1.1.202006162103
+Export-Package: com.microsoft.sqlserver.jdbc;uses:="com.azure.core.cre
+ dential,com.microsoft.aad.msal4j,com.microsoft.sqlserver.jdbc.datacla
+ ssification,javax.naming,javax.naming.spi,javax.security.auth.callbac
+ k,javax.security.auth.login,javax.sql,javax.transaction.xa,microsoft.
+ sql,org.ietf.jgss";version="13.4.0",com.microsoft.sqlserver.jdbc.data
+ classification;uses:="com.microsoft.sqlserver.jdbc";version="13.4.0",
+ com.microsoft.sqlserver.jdbc.osgi;uses:="javax.sql,org.osgi.framework
+ ,org.osgi.service.jdbc";version="13.4.0",microsoft.sql;version="13.4.
+ 0"
+Bundle-Name: Microsoft JDBC Driver for SQL Server
+Bundle-Version: 13.4.0.jre11
+Bundle-Activator: com.microsoft.sqlserver.jdbc.osgi.Activator
+Build-Jdk-Spec: 11
+Created-By: Apache Maven Bundle Plugin
+Build-Jdk: 11.0.15.1
+
+Name: mssql/googlecode/concurrentlinkedhashmap/ConcurrentLinkedHashMap
+ .class
+SHA-256-Digest: miScusVEaEn3TQTMIoHn/E3DnG0Is0J+m5g7DwBwxFo=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerCertificateUtils.class
+SHA-256-Digest: iG/0lB1nqmExtIWoHcZ68NReQ7WLLbBIVuLRKZfTyWE=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerBulkRecord$ColumnMetadata.
+ class
+SHA-256-Digest: bzvINdjF5G7INauQ6GypiF0L3kq0T4JMc0hyAwggqWo=
+
+Name: com/microsoft/sqlserver/jdbc/Column.class
+SHA-256-Digest: Vd9e6Za2mzhPNDL27euQvyO747HhWTsEbtJmfB9iV8U=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/ConcurrentLinkedHashMap
+ $DrainStatus.class
+SHA-256-Digest: PebMxrInT9RROOuLNMydtVSeuaabyB+JrWWPrvL3MaY=
+
+Name: com/microsoft/sqlserver/jdbc/PerformanceLogCallback.class
+SHA-256-Digest: pvuDkUlu2KnShXp96WKsCCO1wPQQ70vSeWSHdfD592M=
+
+Name: com/microsoft/sqlserver/jdbc/JavaType$1.class
+SHA-256-Digest: j30uU296FHVCc3A7cTXzHfjLSzl8hfZ+POiXWtqmuPg=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerResultSetMetaData.class
+SHA-256-Digest: r4GEEaMScZU/P1DbPptonXL3I9fVCNnlZUuxwRcmcHM=
+
+Name: com/microsoft/sqlserver/jdbc/spatialdatatypes/WKBLinearRing.clas
+ s
+SHA-256-Digest: kW1mv8Bkw4K0vcKOgf08lFRymGMG2pnL/c5flz4geZg=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerLexer.class
+SHA-256-Digest: zSAwamj0pqIj3ukN4Y7G4IIt1FjiKNWSFuOl9RyXCzY=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerPooledConnection.class
+SHA-256-Digest: DGZq0G0Zd40DC6icY2WVWfkNJKHyMr7Z/5Dmaq2W3A8=
+
+Name: com/microsoft/sqlserver/jdbc/StreamPacket.class
+SHA-256-Digest: 1/LFSoXsJ69ouo1GjHZxgk01+oN1fag9U9dLQgZg7yU=
+
+Name: com/microsoft/sqlserver/jdbc/EnclaveSession.class
+SHA-256-Digest: OMABl4sxicYKC44xWfqnspVHSb0I6FHK16g/J0XVDCw=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerDataSource.class
+SHA-256-Digest: OdZfN+ETQJnHkozPB75w4tKRaIxbW4A/nwl8CvGE5tY=
+
+Name: com/microsoft/sqlserver/jdbc/VSMAttestationParameters.class
+SHA-256-Digest: xkNXoAy6BrskrqpklD/4Hf4Ir4semm0mEVa5stcIVhc=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerCallableStatement.class
+SHA-256-Digest: 2W12k9yeGLaOp6T+ubS5x0tzRHyrIuU7wvwi9NTP7AI=
+
+Name: com/microsoft/sqlserver/jdbc/TypeInfo$Builder$BigOrSmallByteLenS
+ trategy.class
+SHA-256-Digest: rF87Le8oDs5xX1KYtIHEDmai0TeL1oAbWruSQ+aGNVM=
+
+Name: com/microsoft/sqlserver/jdbc/SimpleTtlCache$1.class
+SHA-256-Digest: NuT66yZPnMTnHbuQElQsOvdvvhlxDrVa52e+oz7ku+g=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerLob.class
+SHA-256-Digest: cg5IiFVYe7eMI71yDITdVhTXfE5T8+dLQQanGAVNJYk=
+
+Name: com/microsoft/sqlserver/jdbc/TypeInfo$Builder$5.class
+SHA-256-Digest: 6aYcWcsHrYuPEIt8G9TZQ4dKsOrwChWrDAkU4MUsuNs=
+
+Name: com/microsoft/sqlserver/jdbc/Nanos.class
+SHA-256-Digest: x/61osgaE/Ji2jdozrjP1atleOAs91H6lXzF8OvbpgE=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerConnection$1ConnectionComm
+ and.class
+SHA-256-Digest: ww4mkX9ZiqaEpfG6a9umw0ZkZ7zJQDUnR+02iuy+yq4=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/ConcurrentLinkedHashMap
+ $UpdateTask.class
+SHA-256-Digest: bDSYbvxFdSkkoFdElt3Q3YxP1HC6wSQprCTRmad+04I=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/ConcurrentLinkedHashMap
+ $KeySet.class
+SHA-256-Digest: WT+cIExB1jmZWdquEfr8I2n38nswdQXya+pxQcBH/8A=
+
+Name: com/microsoft/sqlserver/jdbc/TypeInfo$Builder$16.class
+SHA-256-Digest: iqn5FX98fOn3/vUTBY5sK0oQGA4AyXgNkO4t0X2BB34=
+
+Name: com/microsoft/sqlserver/jdbc/SessionStateValue.class
+SHA-256-Digest: cdZhuqJabY6BOp3gxNqAyf3ub+pkNOwpGv78E7E2BNM=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/ConcurrentLinkedHashMap
+ $AddTask.class
+SHA-256-Digest: 8rEgfxsXqoJtnmpFMW3FYFS6uvAri5Rlu+CyAt1u8bs=
+
+Name: com/microsoft/sqlserver/jdbc/spatialdatatypes/Point.class
+SHA-256-Digest: aFPaG2p8JTFSOA3QSs4Th4uX4J51rm630kR0X72cl+s=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerConnection$FedAuthTokenCom
+ mand.class
+SHA-256-Digest: tU4zN5oWstWEy+q6GNiemFrThPuKxM5GKMebAC/L3DM=
+
+Name: com/microsoft/sqlserver/jdbc/SSPIAuthentication.class
+SHA-256-Digest: 7QKlPzND3fcr0w+bcCSxx/2RdeNepQsB4Cukw8tM+lg=
+
+Name: com/microsoft/sqlserver/jdbc/SQLCollation.class
+SHA-256-Digest: L88YSJPngsdDnmpm6O9mSA0tdGiljNGQz4vECROffSE=
+
+Name: com/microsoft/sqlserver/jdbc/ISQLServerMessageHandler.class
+SHA-256-Digest: Ivh9kzJfjx7cOie8Zxeh5ZN47SwAbyezy13q1lS33/4=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerEncryptionAlgorithmFactory
+ List.class
+SHA-256-Digest: zjq3GU6WUPle3iqLeAHJ6M3Ft8igtx5iRPJQrx+XKhM=
+
+Name: microsoft/sql/DateTimeOffset$SerializationProxy.class
+SHA-256-Digest: YSQcR6PcAmkht8EnYuhyJTeFwoty9AW+Z8gANOWEHiU=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/Weighers$ListWeigher.cl
+ ass
+SHA-256-Digest: LFfSz2PPUu5gb0L8FXNzkCG1kPnzvT5ja7XwJ2T56Fs=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/EntryWeigher.class
+SHA-256-Digest: RSahGqYKxrIZr50wCx2CX+v683+IVXoDh+GKugTP468=
+
+Name: com/microsoft/sqlserver/jdbc/NTLMAuthentication.class
+SHA-256-Digest: p7USEiMcF5uXSOjz1NRzGX0zcvmLVa4CMzi9eUZfbKg=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/Linked.class
+SHA-256-Digest: FEUK1CjX/E/zy8Ppp0hS9xB1esuhVCwh1h/DNR+NsNs=
+
+Name: com/microsoft/sqlserver/jdbc/RowType.class
+SHA-256-Digest: UQDP4lObb3YXIven6r4f/6EEJsKIH6iWvTYvN9jIl/g=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerAeadAes256CbcHmac256Encryp
+ tionKey.class
+SHA-256-Digest: Js9TNECzUo14VRd3sTOCo3j++C1ZOMzNGrRTl09I3Cc=
+
+Name: com/microsoft/sqlserver/jdbc/DTVImpl.class
+SHA-256-Digest: 32PddhfKvRJKqrkUlz9gmcCCG9PmCfwRA6dtFhRUlCY=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerDataTable$1.class
+SHA-256-Digest: CjDqYKc0F5vXSQX4uWZV/sq6miDHs8Qn4y+wIPT1gjY=
+
+Name: com/microsoft/sqlserver/jdbc/AASAttestationParameters.class
+SHA-256-Digest: mgXj/+OaLbpw2krBkv3zOijXspJORcDl7D+Cfm6vNfM=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerStatement$StmtBatchExecCmd
+ .class
+SHA-256-Digest: 9vDUEWqFdem0L+p2UymxoPL6BoLiLzbxWYF8jbbhHn0=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerResultSet$1UpdateRowRPC.cl
+ ass
+SHA-256-Digest: ukraKt+jkHVVglzA2SnNQbcDpxORyom1QW7kzuw5lF4=
+
+Name: com/microsoft/sqlserver/jdbc/X509CertificateEntry.class
+SHA-256-Digest: KE05BVpW1OuYayjnp5SrOLgLwl9XvIE6c+8+PAh+gG8=
+
+Name: com/microsoft/sqlserver/jdbc/TDSChannel.class
+SHA-256-Digest: rXN7o3zDl1aw8OgLgt5bD+ppLQZBdLYoQG2qA/4ZB0o=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerBulkCopy$BulkColumnMetaDat
+ a.class
+SHA-256-Digest: 78QlzaRGm7WIcUlAsDA92eoO+xTruIwMRkN09c1M+PM=
+
+Name: com/microsoft/sqlserver/jdbc/Util$1.class
+SHA-256-Digest: ctIvafFft5TwDxqMUs6JvV6BQ6nJT/B/GGUt7V2+sZA=
+
+Name: com/microsoft/sqlserver/jdbc/Encoding.class
+SHA-256-Digest: gK5R/WqJu4tBZqgILqerwObyk51znP5SrdR9ajP6lH4=
+
+Name: com/microsoft/sqlserver/jdbc/dataclassification/Label.class
+SHA-256-Digest: 7CXzzLcUfaLgFTP9d1yvDCb2zVS09jDGGxJW/OQCio0=
+
+Name: com/microsoft/sqlserver/jdbc/CekTable.class
+SHA-256-Digest: AFvvJRaSJKKomCUF5t09tuyE6TYIW3izFaj7J4v2X4Q=
+
+Name: com/microsoft/sqlserver/jdbc/dns/DNSUtilities.class
+SHA-256-Digest: 1X7RuJq2Cw00PRWNQp9D+L9PSAlPmg5IS28Xu5KvaDU=
+
+Name: com/microsoft/sqlserver/jdbc/DriverJDBCVersion.class
+SHA-256-Digest: I5amJXHgqSXmhbDIRU7Dxo5huc8ZJ1Qc+0C42EpLcF8=
+
+Name: com/microsoft/sqlserver/jdbc/TypeInfo$Builder$7.class
+SHA-256-Digest: m0zBDJyo2+ZYV6k58ACHVTK1sMgyFw+05bbRK7bUdbw=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerResource.class
+SHA-256-Digest: UljOL/3njxnB/f6DF/DZlOx/aFvcwcaG4GDI9WzBBQI=
+
+Name: com/microsoft/sqlserver/jdbc/TDSChannel$SSLHandshakeOutputStream
+ .class
+SHA-256-Digest: K9eyI1TwuPA53XjV1MxgczPYm2QAllRBji7tAr3lJ9Q=
+
+Name: com/microsoft/sqlserver/jdbc/AuthenticationScheme.class
+SHA-256-Digest: As/uFgbQ8GDVuleeMvvx44dBLPlOAFr/wBFi+oNZPJI=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerSecurityUtility$Credential
+ .class
+SHA-256-Digest: FAyit7+aCYw4akJeoyq7eTV3+Pt0CY7SbOk24WlpSCA=
+
+Name: com/microsoft/sqlserver/jdbc/UserTypes.class
+SHA-256-Digest: aqEQFUFuf+fqoJFtEW3n2pX0I44WmU+kuiqmpYDyFeI=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerResource_pt_BR.class
+SHA-256-Digest: cBgR/10AIUkzSibg64RHIcVxXBGQHPT4cCVbhyqxUK8=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerStatementColumnEncryptionS
+ etting.class
+SHA-256-Digest: y0SLf1/NJ7d0p7VPxBx6/6FsIs5Cfpzb4jVKJ5ytV5U=
+
+Name: com/microsoft/sqlserver/jdbc/SSType.class
+SHA-256-Digest: jWZ5gFtldNd8Zn0EzeeM+bTw/QDYIrG4bSRCTmhVEds=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerResultSet$1CursorInitializ
+ er.class
+SHA-256-Digest: ywRJ8kNUZTgQjG5vzCa2MtAEqJ/u39Vuqs0HhsTwnyM=
+
+Name: com/microsoft/sqlserver/jdbc/TypeInfo$Builder$DecimalNumericStra
+ tegy.class
+SHA-256-Digest: UkTsnuI2dJ04B3tC630MUOwV6ufKoNgmjz9p0s+xXhQ=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerConnection$CityHash128Key.
+ class
+SHA-256-Digest: sLYP7tLDRbX6bybTL+nMZxRCxzGonrf28EX/LQeANrE=
+
+Name: com/microsoft/sqlserver/jdbc/TDS.class
+SHA-256-Digest: chDUvsS1PaXcEhVMResZpN4JOz9pib2lhSArHkUidJY=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerResource_es.class
+SHA-256-Digest: v39JI+YPYjTMuMKt4DBQwVxVjIf0UZim6Y6JUbpniXg=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerMetaData.class
+SHA-256-Digest: Aeogu+52EMY5xwTyhxiX90OFz6K4R/iD5CFvMnJOyqY=
+
+Name: com/microsoft/sqlserver/jdbc/ISQLServerMessage.class
+SHA-256-Digest: rvRuFbaPR6FkUMOeCDFOx4oSbdDIqJTBlPX7PI7t9uk=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerErrorListener.class
+SHA-256-Digest: LRYFWjqtTop8bG0ujBbWnjNp7powi3tsrp87TkyRGKs=
+
+Name: com/microsoft/sqlserver/jdbc/EnclaveSessionCache.class
+SHA-256-Digest: ZOT2qtinNqd0X6W2kNdO5r5PJScwusQk1AMrinUrI4c=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/Weighers$SingletonWeigh
+ er.class
+SHA-256-Digest: wapbOBM2BBCI4k1Kb1tQGgXzRvlY9Ccb3M1A733/dS4=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/LinkedDeque.class
+SHA-256-Digest: dLZz1sWfhxf1/hzHR5oW1fB66ET4oCvVA7/b5zDAV0k=
+
+Name: com/microsoft/sqlserver/jdbc/FailoverMapSingleton.class
+SHA-256-Digest: loUMbrINbDyVD+brT5arCY3v5r4Zime6hKAWwGj7jw8=
+
+Name: com/microsoft/sqlserver/jdbc/ServerDTVImpl$1.class
+SHA-256-Digest: /skCF4OdjnO7lEx6tXXai09arZmACGZ93r+HeKuZ2r0=
+
+Name: com/microsoft/sqlserver/jdbc/ISQLServerResultSet.class
+SHA-256-Digest: KZPWMWAAPboHQCNhQ8j1edYbMtzXdXsWxX9NK+8Y0fo=
+
+Name: com/microsoft/sqlserver/jdbc/MaxResultBufferCounter.class
+SHA-256-Digest: nqx/dxhSCBDddY6GVcKdoNgP2RjBM/y60QlTOTRA2FA=
+
+Name: com/microsoft/sqlserver/jdbc/StreamTabName.class
+SHA-256-Digest: 0e/OMwfefprSKPYNgDRxekWVA8s3OACVLCUK6E8zaCY=
+
+Name: com/microsoft/sqlserver/jdbc/Column$1.class
+SHA-256-Digest: ftZrb8V3b887RhqNXWEWSg/XXk+Z46o1oUTPjAGF/Go=
+
+Name: com/microsoft/sqlserver/jdbc/SSLProtocol.class
+SHA-256-Digest: SDEE9hKtBK1yZkkN8Z9cdxmuS0LAdQ2oW4qdXucPyek=
+
+Name: com/microsoft/sqlserver/jdbc/StreamLoginAck.class
+SHA-256-Digest: J4afF6baSJa25wHEJ+8A84oBxIP9DO+jcBzB9LegvrI=
+
+Name: com/microsoft/sqlserver/jdbc/SessionStateTable.class
+SHA-256-Digest: UD2m2lmB8hDWQiLnb6uE26WlvuwMuH2AJXWaldVMgfI=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/ConcurrentLinkedHashMap
+ $DrainStatus$2.class
+SHA-256-Digest: D6qLfiovDUk3JKaXHFDQQt+1IrdqrE//NwUo4ukXjmE=
+
+Name: com/microsoft/sqlserver/jdbc/KeyStoreProviderCommon.class
+SHA-256-Digest: yQmvkmNVHMIFmGM0jnW64Gv+g4jOutZifwavkkKDY58=
+
+Name: com/microsoft/sqlserver/jdbc/XidImpl.class
+SHA-256-Digest: mQ+PWnwn9wlRzUlbc95qG/ZKOjvp59Sf+NsiBO2xt5w=
+
+Name: com/microsoft/sqlserver/jdbc/DescribeParameterEncryptionResultSe
+ t2.class
+SHA-256-Digest: ga1si5DIHE8dqFKl8fKeuXo1Lp937yK06p+tyhfEmlM=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerClobAsciiOutputStream.clas
+ s
+SHA-256-Digest: fKrJPrAcyEXT44421Pv/ATJEjcxiiR6vBkr7/R20OZc=
+
+Name: com/microsoft/sqlserver/jdbc/dataclassification/ColumnSensitivit
+ y.class
+SHA-256-Digest: bY20qqTRgjWwCyx19KQEIun9PPzt5CmRgSPwqxBGWj4=
+
+Name: com/microsoft/sqlserver/jdbc/JavaType.class
+SHA-256-Digest: XtqZd/xSi+HqPH3LOZJfsiDR4jno1xezyBXNrp+yLTw=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerPreparedStatement$1Prepare
+ dHandleClose.class
+SHA-256-Digest: h95LElq+EVgsJvgRV5RQDqoE3o+02QWjlblxIWCctkI=
+
+Name: com/microsoft/sqlserver/jdbc/KeyVaultTokenCredential.class
+SHA-256-Digest: KDrROoyaVDkY0E8ZbX7Rk0sqJ0Pr7WEFhjXqC1a/v9s=
+
+Name: com/microsoft/sqlserver/jdbc/PerformanceLog$Scope.class
+SHA-256-Digest: 0Xq/1JoejuKmtAGWNrHM2FqaSzoThvALZVkr5Bon+5E=
+
+Name: com/microsoft/sqlserver/jdbc/JWTCertificateEntry.class
+SHA-256-Digest: nwCBIWuyVAO3O95UnlAHI3//NDHAfs/ll5BJlEwQGaE=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerBouncyCastleLoader.class
+SHA-256-Digest: 5xHPVHgCGzdQODmDi2GIllzVwdYMuEusdDUxQk8tR7g=
+
+Name: com/microsoft/sqlserver/jdbc/SocketFinder$Result.class
+SHA-256-Digest: sRHiuSfYjTMFMpIBnrVLjBUpVz9KGXreUu7/oaU4Wmc=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerCallableStatement$1OutPara
+ mHandler.class
+SHA-256-Digest: 71kaSblntkBrSz+4VDsq7m+VLbmjlYzLzijiSyu4C74=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerEntityResolver.class
+SHA-256-Digest: mhGlr/NdQ48kUJR/LT3LEd+3XySyFkja2I+Rp4Ih9Bc=
+
+Name: com/microsoft/sqlserver/jdbc/TDSReader$1.class
+SHA-256-Digest: YI0M42tum3ZQbGVe4XkyUfvh9G3vpIO94IdeA0EzDhk=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/EvictionListener.class
+SHA-256-Digest: DbdfaX17DwZXgSMts7b2Q1ir9JCezAAbGimbY8c5X30=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerBulkCopy$1.class
+SHA-256-Digest: sg2Lkm/Alhj+Mni/CLxvasCgzjFj+3mkHPCqh1NUE70=
+
+Name: com/microsoft/sqlserver/jdbc/EncryptionKeyInfo.class
+SHA-256-Digest: e1Y0I3I9XLD8cxpkB3iWq39IboWrIBM7opptq0WZpX0=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerResource_ko.class
+SHA-256-Digest: TV4L+NFS8RBZoeZkoMZpw0YJV1zRqoI+JaioZzysEUk=
+
+Name: com/microsoft/sqlserver/jdbc/TypeInfo$Builder$11.class
+SHA-256-Digest: b5XIXGCclBG7jlFi7uOMT8D14z71i6pqGpxVqKSAsJA=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerClobBase.class
+SHA-256-Digest: zl1RtjFm+rIQ0VMS7D7OYVLRAh2lPhvvF1QWa8hRgok=
+
+Name: com/microsoft/sqlserver/jdbc/MaxResultBufferParser.class
+SHA-256-Digest: ujrIXiVAz5l3DFNJ7238Ov0dhS6xIvoENnQ4O5HycnE=
+
+Name: com/microsoft/sqlserver/jdbc/IPAddressPreference.class
+SHA-256-Digest: 5DoJIvbZv3svjUO7+jY9JliI22VJ6KrGmJhZGpwPyN8=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerError$TransientError.class
+SHA-256-Digest: 5dU3FNkkXrXfT0ccnK6WBspV6ZXC6ty3oEL3Vo1clTA=
+
+Name: com/microsoft/sqlserver/jdbc/JDBCType$Category.class
+SHA-256-Digest: VbDe2CwIQZpulr9l5dDNodZBocWYBL+BQS8dFWG3Y+4=
+
+Name: microsoft/sql/DateTimeOffset.class
+SHA-256-Digest: jGWcf2t/r0xYxM/aNfusxEtcFPk9Eh4fXC2MpeFxbA4=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerDriverIntProperty.class
+SHA-256-Digest: Dz2djP6Y+2/o+pWxXsShwg/FK7BsmGpKwgcRc6Pbmxw=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerEncryptionAlgorithm.class
+SHA-256-Digest: IquWjlbxjp47bKP5xDh8m4G2B2ezSPUEjlEY34ofY90=
+
+Name: com/microsoft/sqlserver/jdbc/JDBCSyntaxTranslator$State.class
+SHA-256-Digest: 9ukYMtFvFAgkIMTryQ8b8xBcqGRow69+G7xHIYhd9aY=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerConnection$FederatedAuthen
+ ticationFeatureExtensionData.class
+SHA-256-Digest: lZCCZBdELRCx7YCVOZtgWWb5nnpgUHeEwdOjYeps9H0=
+
+Name: microsoft/sql/Vector$VectorDimensionType.class
+SHA-256-Digest: ws4XDvThJMtOtaAyltqi7qLWsyMOR21FN1ajvZsTJ14=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerConnectionPoolDataSource.c
+ lass
+SHA-256-Digest: GgghmSKXGpvIictO6757l/RjuNy30Ngoi3y7m0zZ1Es=
+
+Name: com/microsoft/sqlserver/jdbc/TypeInfo$Builder$3.class
+SHA-256-Digest: FYvx/lQ56CF987Gh7rhOhr7O2Gw/VpXXjWzqs+Ki4Ng=
+
+Name: com/microsoft/sqlserver/jdbc/TDSParser.class
+SHA-256-Digest: t8KeULPdSLiH5JDpYUSErlHmtQfdXIpqD1JxS1UdGaM=
+
+Name: com/microsoft/sqlserver/jdbc/SQLState.class
+SHA-256-Digest: 78DKw2mcUnhruy1QDerp5Ct1h/2eNfW5HiS7eEY1b6c=
+
+Name: com/microsoft/sqlserver/jdbc/ActivityCorrelator.class
+SHA-256-Digest: kvEEfLUzeK8HNQtZwdVtxKMTRmdPIRjCGsYOYQGrzpo=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerResultSet$1CloseServerCurs
+ orCommand.class
+SHA-256-Digest: UXOAA8hJr4rcwcVpHHN5/FHXnl7PBBdMnqGYFo5tDiI=
+
+Name: com/microsoft/sqlserver/jdbc/GregorianChange.class
+SHA-256-Digest: nfIzmdhYciDGGYJf4dPPr0Yt1eEK3osEiLd4kDVaVWM=
+
+Name: com/microsoft/sqlserver/jdbc/SSPIAuthentication$1.class
+SHA-256-Digest: pU4fbVYe6Ps8BdsKgSNT21adzQBcv81GJlePsRiyUU0=
+
+Name: com/microsoft/sqlserver/jdbc/PerformanceLog.class
+SHA-256-Digest: NClxxGWnsVA1DB0Yzq+aBRQ8as3wzWL4yZMYPEs9pbY=
+
+Name: com/microsoft/sqlserver/jdbc/DTVExecuteOp.class
+SHA-256-Digest: 5VPOLTebOUBjkIQJb1F476KRzYhxDbKnmBznX6uyhKk=
+
+Name: com/microsoft/sqlserver/jdbc/JavaType$SetterConversionAE.class
+SHA-256-Digest: a2hxhkZLU2wA5eN6CW23L2j+LIwwDCbolMZ2M1kabUc=
+
+Name: com/microsoft/sqlserver/jdbc/TDSReaderMark.class
+SHA-256-Digest: Acdc9kTdJ1rbebF0LQNn7CyPED03tJ4DNMkZvw+ULFA=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/ConcurrentLinkedHashMap
+ $RemovalTask.class
+SHA-256-Digest: SDFQNsvOjh0iy45sNbxtzcL69JCr7gvg6lGO4f1IyiI=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerResultSetMetaData$1.class
+SHA-256-Digest: 8snOQAsUg0394HhJ1rJrpNpwAnGhLPa+4pX9DI0496w=
+
+Name: com/microsoft/sqlserver/jdbc/BaseInputStream.class
+SHA-256-Digest: 70eyPZRItbEhkG0EZBIn8LjheTFpDwBwXpfNgAJSXGw=
+
+Name: com/microsoft/sqlserver/jdbc/dataclassification/SensitivityClass
+ ification.class
+SHA-256-Digest: axj4kakqT/Ai/9ooRsLekXuWyidvnSYuoQMoUofDgpg=
+
+Name: com/microsoft/sqlserver/jdbc/VectorTypeSupport.class
+SHA-256-Digest: cRzKWK90Y6qiix4knj+qdI3ZXc9d2OQ/Uy3Ru/VGmOg=
+
+Name: com/microsoft/sqlserver/jdbc/DataTypes$1.class
+SHA-256-Digest: 9OuhLyYmbahfpgFNsbWI3/aeTlrjJkECNk3UgYXV2p0=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerPreparedStatement$1PrepStm
+ tExecOutParamHandler.class
+SHA-256-Digest: 8btNlrChowbe3fVXvtMcF3Hr+J51OFcM+8L6RSaAdOM=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerResultSet.class
+SHA-256-Digest: QxoAQBq1WqOcNpiI3k94xloWpS2xDt3hkxOn3VNgi0M=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerSpatialDatatype.class
+SHA-256-Digest: DecYQmWIapuEhze3fMz1NHolaZ3rhBvtCVF1x8UV9SE=
+
+Name: com/microsoft/sqlserver/jdbc/ApplicationIntent.class
+SHA-256-Digest: ZLpU8D5WqZWigHaNsdKI0VJwKp0vZhEa6Ie/+bFxkpA=
+
+Name: com/microsoft/sqlserver/jdbc/spatialdatatypes/Figure.class
+SHA-256-Digest: bEOeVD0GgOUPflgWRh+D9l3TGR62d/A8F2va18FJ9BQ=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerConnection$IdleNetworkTrac
+ ker.class
+SHA-256-Digest: dAc3wf/XZ69DIeR7adFybbKvzL5+SXMK0rJZR8aJprA=
+
+Name: com/microsoft/sqlserver/jdbc/ISQLServerDataRecord.class
+SHA-256-Digest: JI0PZ7+Mu7udVs/btbyEbOFCosYtu7Q07Rd2ushHH9U=
+
+Name: META-INF/maven/com.microsoft.sqlserver/mssql-jdbc/pom.properties
+SHA-256-Digest: nlc7b/gc2MdKBsIToM914sk6qQ0o2vat/yYlrlmkhPg=
+
+Name: com/microsoft/sqlserver/jdbc/StreamRetStatus.class
+SHA-256-Digest: 4DhF9891c6DUb9S41Gm+iQo1vWZ0fV3k2NP6Ie+HDq0=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerNClob.class
+SHA-256-Digest: uQk8xT4Ibyqmhwvjy4cmzqaLUXHP8k83r4RBC9o00bc=
+
+Name: com/microsoft/sqlserver/jdbc/TDSPacket.class
+SHA-256-Digest: WGcFn3yZl8N8etTjUVWIpUsYYTXbQm+aaKHHiEceanc=
+
+Name: com/microsoft/sqlserver/jdbc/DLLException.class
+SHA-256-Digest: e5su8nSHg9PjULRX4ZD5wd+YSJWGEybsiz/lHzKGJMI=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerConnectionPoolProxy.class
+SHA-256-Digest: 15hstY2f6P069c4BojimcYCNjsvUR8YGbPKsel90R8w=
+
+Name: com/microsoft/sqlserver/jdbc/Util.class
+SHA-256-Digest: IcuqGQ+Hryeit2ybeXGNzRYIQsn9W0GmipAAGyFZJB0=
+
+Name: com/microsoft/sqlserver/jdbc/SimpleTtlCache$CacheClear.class
+SHA-256-Digest: Bq91pKnjdVDU5mgnyXKv/Re4GC/E7q0C87JEBSWXVDs=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerDatabaseMetaData.class
+SHA-256-Digest: ZobFnUj3Oa/sGqd9E5N7GESPP8TS75SpM3JmvfcE6CE=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerConnection43.class
+SHA-256-Digest: uaYqoRL4nfN9uOPAape4PYJasTqLDsACyKEzY4zlF74=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerAeadAes256CbcHmac256Algori
+ thm.class
+SHA-256-Digest: rjB0kAe/3UhVFEkhMQEC+tosRnPlzzVR0/uJ/e4KHF8=
+
+Name: com/microsoft/sqlserver/jdbc/JDBCType$SetterConversion.class
+SHA-256-Digest: E5peYfSBawEHo1Fm0Nbq/Inlwxpaotq2fLzH7iseMUk=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerDatabaseMetaData$CallableH
+ andles.class
+SHA-256-Digest: 2CndipX7WYvjXGGs7qLydvZroGWH8yVrv5hmQs/6I3c=
+
+Name: com/microsoft/sqlserver/jdbc/StreamSetterArgs.class
+SHA-256-Digest: 62yE/SlJRSs/vnJTp5XgT2zibpO1H0WiwQkscLREqqs=
+
+Name: com/microsoft/sqlserver/jdbc/spatialdatatypes/Segment.class
+SHA-256-Digest: MmhKYi8EYGbchRYs5fANN+/U+CQ04IC3/OOdTev5gzk=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerBulkCSVFileRecord.class
+SHA-256-Digest: 6xUHnuimzcy1KnTZrVkmYEqMah/8NVJ5G99zk72ghAs=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerResource_zh_CN.class
+SHA-256-Digest: xlNjcOLEqIRKbUx/OkH0AOv57xiTulJScu+EXfFIBuk=
+
+Name: com/microsoft/sqlserver/jdbc/DTV$1.class
+SHA-256-Digest: 0KeImmBOgRhrujLQ8WLwf57EixcXLC5GuCZxb1vCVjk=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/ConcurrentLinkedHashMap
+ $KeyIterator.class
+SHA-256-Digest: mcT89fRJACpOsK4RT3DUNW/tSPmzLLX0ruDW5MR4Z/I=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/Weighers.class
+SHA-256-Digest: U8Xl2atM5qR4OsFXLoD1237DIZuMP+TRb0e0bemB6oY=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerClobWriter.class
+SHA-256-Digest: VBallDsH/m/Chkd3fctdLlceZSvNiDZbo1wBo/DTox0=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerConnection$PreparedStateme
+ ntCacheEvictionListener.class
+SHA-256-Digest: bH6QnRK8TqT/sRB4zN4PJUx2PoKO1acEoIGv661wLdI=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerClob.class
+SHA-256-Digest: TNpKmY1deT5pBkwat6etMRayluUat2f1itQ1Db0Uqyc=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerConnection$1.class
+SHA-256-Digest: RX8kznTulep99J+HSoxaQM/C4Fbz0AIRHjWOQhZ2LpU=
+
+Name: com/microsoft/sqlserver/jdbc/JDBCSyntaxTranslator$1.class
+SHA-256-Digest: zyZ7IF8zfgaiMQaMVNIFMcoJhBQZonFPy62EEFw90ME=
+
+Name: com/microsoft/sqlserver/jdbc/AppDTVImpl$SetValueOp.class
+SHA-256-Digest: V6JuhuU4vQR2KEk//Fdmt7+pAtu8+Y9cw8otvqJtd0A=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerDriverObjectProperty.class
+SHA-256-Digest: My+a/Z8ZsPZdmUWtfxi9Z0WYBbMgAR4bR8mVsBy6EyU=
+
+Name: com/microsoft/sqlserver/jdbc/VectorUtils.class
+SHA-256-Digest: vZE3AjHBq7gkHyX+cDykb+CoyOSogRP9OLr0YLMsTck=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerConnectionPoolProxy$1.clas
+ s
+SHA-256-Digest: w1VExWOcQGj2GuiCSUSx0ej62NdMXEcTLdvzbAavrl0=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerInfoMessage.class
+SHA-256-Digest: /ov2sYHcMfAkJFqBV+kSfalFlwaDpgJqVkmFc9n4JZI=
+
+Name: com/microsoft/sqlserver/jdbc/IdleConnectionResiliency.class
+SHA-256-Digest: x2FX6MsX3MT+KoUIltdWguknELKlF/OAWE/9lF1pinU=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerMSAL4JUtils$TokenCacheMap.
+ class
+SHA-256-Digest: 5KzJ5j+AfvR5/YP5+nD7RgROBCBTHafHH/Z2nx3dmdM=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerResultSet$1InsertRowRPC.cl
+ ass
+SHA-256-Digest: 0DG7tp228s9fd9l84+1Tb1OvtUT/fm1pOh7MvFo9wf0=
+
+Name: META-INF/services/java.sql.Driver
+SHA-256-Digest: bzPHanLs9ufR+6Oggk08p/PYwdHDVSRKBulpKNO3fGc=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerConnectionSecurityManager.
+ class
+SHA-256-Digest: Fk5+dxh5NNK7QdwYHynVmUnVUZyA3nWSHjhzql00S1M=
+
+Name: mssql/security/provider/MD4.class
+SHA-256-Digest: BpGHxtpu1vzg0s//naWIXVRaHJEWdE+vA6ZNsDruE0w=
+
+Name: com/microsoft/sqlserver/jdbc/TypeInfo$Builder.class
+SHA-256-Digest: fzFfq7qHfKKTkqJwjU5q4NDkt5t/w9CKjP78D2GP0yg=
+
+Name: com/microsoft/sqlserver/jdbc/ISQLServerConnection43.class
+SHA-256-Digest: Du6LksBokqweHjmjaxHjn/ghynLU82sUj37jD6O7xq4=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerPreparedStatement.class
+SHA-256-Digest: YOF2qvX7/2ZIfoZGFDtKWyQUejH7J6qFCtawOv+is34=
+
+Name: com/microsoft/sqlserver/jdbc/PLPXMLInputStream.class
+SHA-256-Digest: Uarff1lVcwQOJDc+RwMYDy3ZRd+F/bx/7cadjHlwuv8=
+
+Name: com/microsoft/sqlserver/jdbc/TDSWriter$TdsOrderUnique.class
+SHA-256-Digest: FqgtO9+OC6IRc7Fj3y+o3j3gyaDGLQxWKxxNaQUxTGw=
+
+Name: com/microsoft/sqlserver/jdbc/JavaType$2.class
+SHA-256-Digest: 2IS/34Kgk/5sqZNFsX56XM9rqT1xyfPdaDV4F79vjJI=
+
+Name: com/microsoft/sqlserver/jdbc/BaseAttestationRequest.class
+SHA-256-Digest: oUG+D9o4VAxAKtHP0J6BX/esM6eigMBNluwf5bGkD9Q=
+
+Name: com/microsoft/sqlserver/jdbc/CMKMetadataSignatureInfo.class
+SHA-256-Digest: E5fBuyWnWolHNYEs8382rbjXKy0T2zWjueqYJFdwbiU=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerSecurityUtility.class
+SHA-256-Digest: +YQyiDJ7hzhadjqRbhZdjO5HKlImzBA2/8cNuFc6Cjo=
+
+Name: com/microsoft/sqlserver/jdbc/ReaderInputStream.class
+SHA-256-Digest: UoV97tLB2mcvuGi5B/zb52Bi+hrHaR4DFS4Gr/5G2Ik=
+
+Name: com/microsoft/sqlserver/jdbc/UTC.class
+SHA-256-Digest: ZhoqswgWlwBdCX3PGChf++H53r8SsxUX6/ur1s2hiUg=
+
+Name: com/microsoft/sqlserver/jdbc/ReconnectThread.class
+SHA-256-Digest: iDztM7tifgOyw/43nb84mYhjFylwNdsjeXCQAdI/Kbw=
+
+Name: com/microsoft/sqlserver/jdbc/ZeroFixupFilter.class
+SHA-256-Digest: riiQkN838yX7NP5W435/AHt/QflaO9RkKJqbXZJm+bg=
+
+Name: com/microsoft/sqlserver/jdbc/JDBCSyntaxTranslator.class
+SHA-256-Digest: QvIuT8QQ+Ibtw70Lo3QVRSSj32y/0ieoxqQcJvDX9/E=
+
+Name: com/microsoft/sqlserver/jdbc/TypeInfo$Builder$2.class
+SHA-256-Digest: oqNqFJbLtCCMHq7Moos+lF8YLTgiWcbvjrnI0nYnR1o=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerCallableStatement$1ExecDon
+ eHandler.class
+SHA-256-Digest: ZPf5db3FoYN2M9yLOYHVKJDXxqvw0qOIv7PP8akDrWs=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerStatement.class
+SHA-256-Digest: cD/6BZGnCDrzCfhKkg2useb3UHw8o2IjipBRx2pg3I4=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerSortOrder.class
+SHA-256-Digest: f85kbytCrInAz89fwxDGMtxeiSXqD10EmTzivAFMyfs=
+
+Name: com/microsoft/sqlserver/jdbc/ThreePartName.class
+SHA-256-Digest: +6fhe/spgpAQYbBOHq1xno0gxunJ1Dv32Gh4X4txYI8=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerColumnEncryptionCertificat
+ eStoreProvider.class
+SHA-256-Digest: skmOo4+GidAmHRVk/VEajrnkh/OypajpTHb3aP1Er+E=
+
+Name: com/microsoft/sqlserver/jdbc/TVP.class
+SHA-256-Digest: NtrmzMHVeBmmvusK6foJD/xEaysdlkcyzaXstzagpB0=
+
+Name: com/microsoft/sqlserver/jdbc/DDC$1.class
+SHA-256-Digest: nseRnjQm6tee6UtEnGM51Gf/7NuKa101r4cNzaXwiP4=
+
+Name: com/microsoft/sqlserver/jdbc/ISQLServerBulkData.class
+SHA-256-Digest: aEYmJ2dJmdAD7ow/BgF4LBoNYoIwTyNloaWvMsq/maE=
+
+Name: META-INF/maven/com.microsoft.sqlserver/mssql-jdbc/pom.xml
+SHA-256-Digest: easQHk6AIZUT+4vY0FmG8ecOFm6v+6o3UnRaEMx/Srs=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerFMTQuery.class
+SHA-256-Digest: JmjID2RX9RXfx+2rrXTgVzZEYRYu9QSKg65BT5jI7CI=
+
+Name: com/microsoft/sqlserver/jdbc/PLPInputStream.class
+SHA-256-Digest: HDAgWvJ3uWzVaGjBFqfg9I+GsTp5SkfvFitbVZRvqng=
+
+Name: com/microsoft/sqlserver/jdbc/ScrollWindow.class
+SHA-256-Digest: JjgKn67bzIkdHp/iNotRPDw+MkShtKG7yE40XNxjeq4=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerConnection$PreparedStateme
+ ntHandle.class
+SHA-256-Digest: faCck8Y/iJDSnc4aigozBB8PLeN1Cgc0ElfXdkqgYaU=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/ConcurrentLinkedHashMap
+ $WeightedValue.class
+SHA-256-Digest: lYdmjIxPUwoJ6gOnmluY2oqBiT/95QdmzRat0VdP1nc=
+
+Name: com/microsoft/sqlserver/jdbc/ISQLServerPreparedStatement.class
+SHA-256-Digest: WLpnikP78ZWvTr1Ui1VwUnP22xS+BWtTmiCaebU4j/A=
+
+Name: com/microsoft/sqlserver/jdbc/osgi/SQLServerDataSourceFactory.cla
+ ss
+SHA-256-Digest: FEeeNSMzCI+AK+cvGMLq1hfEJwbk6pW8oflJOxZio5M=
+
+Name: com/microsoft/sqlserver/jdbc/TypeInfo$Builder$1.class
+SHA-256-Digest: aDP+budfbOOmLl0UFE9jmlhAtABIA0eA1ApFABTK/qc=
+
+Name: com/microsoft/sqlserver/jdbc/IntColumnFilter.class
+SHA-256-Digest: DJKN5VjZVUPxPngRQs3vI9suEOqEpCXcyEyip1VLypg=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerBulkCopy.class
+SHA-256-Digest: tCnHbIMS3EPvlrVuajkEKvy65zNm9qfdTN/Zz49Jle8=
+
+Name: com/microsoft/sqlserver/jdbc/JDBCType$UpdaterConversion.class
+SHA-256-Digest: 4CHnILCUCm5T4r9UaptgX/ZL8DtijZ0jTwJU/JxJCj4=
+
+Name: microsoft/sql/Types.class
+SHA-256-Digest: FNkCPz2WuDtOxY0fbOjzMKvXdHXSDLB7Ls7VpdRda8k=
+
+Name: com/microsoft/sqlserver/jdbc/ByteArrayOutputStreamToInputStream.
+ class
+SHA-256-Digest: kw5sDFeL7ToWkVG918beJJ6JQYNMa+a9mX4/Z/Tfj0E=
+
+Name: com/microsoft/sqlserver/jdbc/StreamType.class
+SHA-256-Digest: 51IJaC+JnAmsF72cNPBRpXDbDx8oC0tYdV5BVLtbBpE=
+
+Name: com/microsoft/sqlserver/jdbc/ConfigurableRetryLogic.class
+SHA-256-Digest: fjq1zWZpjYz8DAwkXGUTDV0sGIO67UrTwxzbcaRz4Us=
+
+Name: com/microsoft/sqlserver/jdbc/dataclassification/InformationType.
+ class
+SHA-256-Digest: wIs1l5WwHhNX2PuUT/j3C/UU/OgYq/Mkx0AKmbRNouo=
+
+Name: com/microsoft/sqlserver/jdbc/dataclassification/SensitivityPrope
+ rty.class
+SHA-256-Digest: 849bxl8wKu6J/6Tcb1c8zVUSPrr8S7zrNjn0rjz0tgs=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerError.class
+SHA-256-Digest: ns3CmBic9B7wGxftNJPdcV7VOnw7oxh4tJPceORaBa8=
+
+Name: com/microsoft/sqlserver/jdbc/StreamColumns.class
+SHA-256-Digest: +aqlotfO40oznfwcMQoBj+WJotv10GAZaV4pxemnsCE=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/ConcurrentLinkedHashMap
+ $EntryIterator.class
+SHA-256-Digest: 2UZdwPXtYL2zjkHSzhTzjiHfTMOtezUABcGeS9r5l7M=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerStatement$StmtExecCmd.clas
+ s
+SHA-256-Digest: y5I2FiQ/BscCV1E/ZwXtg4mi1ZIEhRoukVXh+apkObU=
+
+Name: com/microsoft/sqlserver/jdbc/DatetimeType.class
+SHA-256-Digest: QaFMeDIa7LyxGs7NowCFFtfzpv7TSwXXX/7MM3MbAyQ=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerAeadAes256CbcHmac256Factor
+ y.class
+SHA-256-Digest: 4Lrr3xaFoobkf8/W3oZ3GjeuQXPA/cc4r/+nTCF3eY8=
+
+Name: com/microsoft/sqlserver/jdbc/InputStreamGetterArgs.class
+SHA-256-Digest: 18KQE5LDPrqTcA4Hz4fjffshJJ133fOPR8Sj2dsw0LI=
+
+Name: com/microsoft/sqlserver/jdbc/SSLenType.class
+SHA-256-Digest: zw6tpOXCyfP6IX4EHl6ZmPBEjBqQaNZu1LTwCHMXhaU=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerConnection$State.class
+SHA-256-Digest: SHzpp/xTvM5R/4ngW8t26Bya6U73iQNPWAaT5Qwl/pU=
+
+Name: com/microsoft/sqlserver/jdbc/TDSChannel$SSLHandhsakeState.class
+SHA-256-Digest: r3gyam5ugQXl+vI6d8Uax/aLmzkFMZd9Winf4LwwK1c=
+
+Name: com/microsoft/sqlserver/jdbc/NoneAttestationParameters.class
+SHA-256-Digest: DrtqHUsMXCN12UMsJNR/ef5nLltpn7okKazyYKJLf7I=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerConnection.class
+SHA-256-Digest: fyOxuTii8b9Ytoy0+IreclK2/dr+czO/ow4wXnkGvP8=
+
+Name: com/microsoft/sqlserver/jdbc/TypeInfo$Builder$10.class
+SHA-256-Digest: DVhDmvm3we4QObS3AwerpYdOfCK+W1MniqqqxMWOyRk=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerSpatialDatatype$InternalSp
+ atialDatatype.class
+SHA-256-Digest: bsaQbPF2Oef5NZ3Xqnn+bvL0qLweCPUpT7d2qiBrvqI=
+
+Name: com/microsoft/sqlserver/jdbc/StreamColInfo.class
+SHA-256-Digest: Xf5Zpo3L7qm37m9+UCCvpvAITzr9l4qC2IJ9dXjezyc=
+
+Name: com/microsoft/sqlserver/jdbc/DDC.class
+SHA-256-Digest: nJVITDyrAJmih/UD2XoFGTWX1k6x0g+aJx6F+056gBE=
+
+Name: com/microsoft/sqlserver/jdbc/JDBCType.class
+SHA-256-Digest: onLnGeb7X44Nh8g/X9HDGD4gsvcZO7JMZBEKtmfM5lM=
+
+Name: com/microsoft/sqlserver/jdbc/KerbCallback.class
+SHA-256-Digest: QCbLE0aGmITQC3POnpnrmx2x8LHg+t+YVhypf80Wplc=
+
+Name: com/microsoft/sqlserver/jdbc/SimpleTtlCache.class
+SHA-256-Digest: L98zz+cU6xmCwok7zcImNdvjF3HU+8ctPj8xn97TTvo=
+
+Name: com/microsoft/sqlserver/jdbc/TypeInfo$1.class
+SHA-256-Digest: sBA3Bete1bVBJxiPuZPD9vThyepUcR9QQJIjKBbCt84=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerPreparedStatement$PrepStmt
+ ExecCmd.class
+SHA-256-Digest: LtZl5pT19CofyG/0S5h22OSeNGN4kybP3aJH7ciUwAk=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerBulkRecord.class
+SHA-256-Digest: cX5J9b+y5vzRQRQmQbd1E6lmnl7ZKryxiJsn9S1IJg8=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerException.class
+SHA-256-Digest: SHGT0yQ1CSg4Mq8/eVIXez4HLXvcClRrEvUYIQxU54A=
+
+Name: com/microsoft/sqlserver/jdbc/ISQLServerSavepoint.class
+SHA-256-Digest: Jb4DIZawGUtSstp/GiH91jVNUSP0b7I8lwtBRf3gACo=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerParameterMetaData.class
+SHA-256-Digest: uRLMJsGap+FGs6GgBhg0dcl0YCWCx77hR3yTMcYMuAg=
+
+Name: com/microsoft/sqlserver/jdbc/DescribeParameterEncryptionResultSe
+ t1.class
+SHA-256-Digest: 1sp+oSGqw7CDiObHzEFpr0CKTVqbYMqRM3O124hAUrA=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/Weighers$IterableWeighe
+ r.class
+SHA-256-Digest: Mc8aFEDKTv9sB94MzFfCNYICh/DAivemUnMEGN6nq/w=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/LinkedDeque$AbstractLin
+ kedIterator.class
+SHA-256-Digest: jYtwpyTp1t6m2RD1GXJLUa9kXwg3FwFz6jCb4rKdk/I=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerResource_it.class
+SHA-256-Digest: +1QILzpUOH7i4e5fJVqTvRKuj57qCLjZvupEJZfA7Gc=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerBulkCopy$ColumnMapping.cla
+ ss
+SHA-256-Digest: nrYMj+90tmyuv8Zw1AhrjaFCnu/KVhn6RqNj9H9DHs0=
+
+Name: com/microsoft/sqlserver/jdbc/DriverError.class
+SHA-256-Digest: jrcZq2u6o36M+AoZoTl7eQSi5eHNBqDKQN0RUK5q37w=
+
+Name: com/microsoft/sqlserver/jdbc/ISQLServerEnclaveProvider.class
+SHA-256-Digest: maGPIBBmcZUjd+AzfJKaKejGfHcrOxDxqLtRfaqUICo=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/Weighers$MapWeigher.cla
+ ss
+SHA-256-Digest: gj0fyU6cWN31oviYlqjxNOBz0yoY5tWZ4VhGYregVU8=
+
+Name: com/microsoft/sqlserver/jdbc/TypeInfo$Builder$15.class
+SHA-256-Digest: 7bR4Po6pIAjVnNdiYyQb4wwmedYjEmfBJQvTLUY9uD8=
+
+Name: com/microsoft/sqlserver/jdbc/ISQLServerStatement.class
+SHA-256-Digest: tYHN2oltQ+DZXrSALs3EWgSu9hVwTilY1SVPyq6J5Ic=
+
+Name: com/microsoft/sqlserver/jdbc/SharedTimer.class
+SHA-256-Digest: +4kMt6xYXrlDMilUt2U3eQpl39RTpGpqivsfAnw9uFc=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerResource_fr.class
+SHA-256-Digest: jiE+xCGhZkA5zfvuyxJy0fx4lf4rlLEiHyvMmfpXJCs=
+
+Name: com/microsoft/sqlserver/jdbc/PersistentTokenCacheAccessAspect.cl
+ ass
+SHA-256-Digest: fa12IPFXBsKzjokRKM7rsBVb3pC7K6Zki39Rh6aCNtE=
+
+Name: com/microsoft/sqlserver/jdbc/ColumnEncryptionSetting.class
+SHA-256-Digest: iUksqfcZV+WxZWnNRQCigMJBIKWSVfxzjpZMjzJs6pE=
+
+Name: com/microsoft/sqlserver/jdbc/VectorUtils$1.class
+SHA-256-Digest: Jqd8xmkYKJ5BSdGYR8Xbsu12RgFeJijAcGilBNz64BE=
+
+Name: com/microsoft/sqlserver/jdbc/TDSChannel$ProxyOutputStream.class
+SHA-256-Digest: F28epC/r4YKOYwK5pT0KXwM09pfXCT8aWLvlPgysjsE=
+
+Name: com/microsoft/sqlserver/jdbc/ISQLServerConnection.class
+SHA-256-Digest: Hf3Naen+PRbYxnhySD5JtRt028c0MNm/rUFuEEKTdVo=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerDriverBooleanProperty.clas
+ s
+SHA-256-Digest: 0+9sW+LWSP0KTD3LsfrEenBII/r2YVlecUPrqIfrodw=
+
+Name: com/microsoft/sqlserver/jdbc/TypeInfo$Builder$FixedLenStrategy.c
+ lass
+SHA-256-Digest: O4C5AVmJf2/tM69UgDzW1forGIfMO6harsc4wSfCw9s=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerConnection$1DTCCommand.cla
+ ss
+SHA-256-Digest: EkdVJk+DuK2/X/mLUO8Y8ETf8Txz/yuuVXlKzJnqjB4=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/ConcurrentLinkedHashMap
+ $WriteThroughEntry.class
+SHA-256-Digest: +4tIj4ycLlgflcTVIS5m0IKEKx2d9KZNQ4fOI+l71cw=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerDriver.class
+SHA-256-Digest: BeO3fzPt/S/jcZZpFRTxTCW2e4ZTmJn1Zo8+lPy1gjs=
+
+Name: com/microsoft/sqlserver/jdbc/ICounter.class
+SHA-256-Digest: WC8OVo5qw6DVjJxCBiEq3wKnF5zipg9M2/y6H+eD9zs=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerResultSet$1ClientCursorIni
+ tializer.class
+SHA-256-Digest: LPktH7wSr0VA54XWDb2EqOsfdjrgX9Ga6URnqqFaZug=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerKeyVaultAuthenticationCall
+ back.class
+SHA-256-Digest: XOvqZ0lEIyYGWjvNI0R/0kaoSkj9BDHxmii0trBx0Fs=
+
+Name: com/microsoft/sqlserver/jdbc/FailoverInfo.class
+SHA-256-Digest: WWp5eaV01BleYhQE0u0ctHmuqQqJF8jj3wB7Iw8m50c=
+
+Name: com/microsoft/sqlserver/jdbc/EncryptOption.class
+SHA-256-Digest: C0p4lkVqi1slW07RLGcayJgf4f78z/0/wuN0ntFggW8=
+
+Name: com/microsoft/sqlserver/jdbc/SocketFinder.class
+SHA-256-Digest: XqEbMqyba0MDn7LTOe58dtiMubA/Lc9rgbDSAL8vxCo=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerStatement$ExecutePropertie
+ s.class
+SHA-256-Digest: iefVroiwgFeuT+lwGuhGxWSq5QptVw3TWojoYiO/fL0=
+
+Name: com/microsoft/sqlserver/jdbc/ServerPortPlaceHolder.class
+SHA-256-Digest: Ylsvdu6IReiKaRwsWhWj/TaHNS3MnogtpzKraD6JRiM=
+
+Name: com/microsoft/sqlserver/jdbc/TypeInfo$Builder$KatmaiScaledTempor
+ alStrategy.class
+SHA-256-Digest: Uedre1vNmiJYVWnpQIMpqmeptuMshGfae1Sb0HASVRg=
+
+Name: com/microsoft/sqlserver/jdbc/SqlAuthenticationToken.class
+SHA-256-Digest: kVMJTI0tn2iDLRuZ2eHZd4M/59k/oeeMi7EoGyTz/vY=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerAccessTokenCallback.class
+SHA-256-Digest: wp1FZHqlsAYQS++1gkOF+U+IQOMJitmJ7h3tk0/AGbc=
+
+Name: com/microsoft/sqlserver/jdbc/OnOffOption.class
+SHA-256-Digest: V5gDmtz68Dx67F6JC3MmRm7UW/G30OD2RnmooyMLWHA=
+
+Name: com/microsoft/sqlserver/jdbc/ServerDTVImpl.class
+SHA-256-Digest: dx70E7R8DH1KTrZp+4NDfLi1EfW8V5IyK2AUTfcx6Ug=
+
+Name: com/microsoft/sqlserver/jdbc/ServerCertificateX509TrustManager.c
+ lass
+SHA-256-Digest: 3+lAHd4wB6VU11tAgiOP6iES+Do+bgs+blyXU6Hbbgw=
+
+Name: com/microsoft/sqlserver/jdbc/ConfigurableRetryRule.class
+SHA-256-Digest: 8Rx1aYKcJ4n9NCM4G64mE/fPDZydV5uDHYSlpfAjHpc=
+
+Name: com/microsoft/sqlserver/jdbc/DataTypes.class
+SHA-256-Digest: gIvjFks/g81CwYChMUu/LaXp8g0JUxdgb1g+t8lv9OM=
+
+Name: com/microsoft/sqlserver/jdbc/AsciiFilteredInputStream.class
+SHA-256-Digest: JwgU5mg34YqOAc4kezoyhbChPBF58AK0fq9FFJAfqKU=
+
+Name: com/microsoft/sqlserver/jdbc/TDSReader.class
+SHA-256-Digest: 6rcKx45lFDEwmu25PPP9H2lk82BWWFLc8i03ThHwFjk=
+
+Name: com/microsoft/sqlserver/jdbc/SQLIdentifier.class
+SHA-256-Digest: FqId8z5KxtRk9S/8XTVo6B7vmbDuygR7dw05KfaPq8Y=
+
+Name: com/microsoft/sqlserver/jdbc/TDSWriter$1.class
+SHA-256-Digest: sNl7TWoA/2dogn1HRmv/um9HDuAV6VcsPd/V8X9Af/A=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/Weighers$ByteArrayWeigh
+ er.class
+SHA-256-Digest: r4uryAgAn1JVB/MresLCG5f8+7OKccKhLbuE6vGKj/o=
+
+Name: com/microsoft/sqlserver/jdbc/HostNameOverrideX509TrustManager.cl
+ ass
+SHA-256-Digest: XA+R3wEGmkrY4detEfTQPwPQt04vt3ossXN0EWwfATw=
+
+Name: com/microsoft/sqlserver/jdbc/TDSWriter.class
+SHA-256-Digest: poZDKcJ5JQfd4EUAnFfjzB7hMZ045n0eSyxpwOE+GxE=
+
+Name: com/microsoft/sqlserver/jdbc/TypeInfo$Builder$4.class
+SHA-256-Digest: u8XHaYX5Gjhm8YAOQdOCigEZAYL7LMm4MbQHQaofTG8=
+
+Name: com/microsoft/sqlserver/jdbc/osgi/Activator.class
+SHA-256-Digest: uS7ber67tOTGwz+GOJu4V8ZK38+tRy36fDZ2D6VckK8=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerSQLXML.class
+SHA-256-Digest: 8EVEhSCg1EkPbwBtLiy2eDkYW4DypnqQhkZRPp+t6dE=
+
+Name: com/microsoft/sqlserver/jdbc/IntColumnFilter$1.class
+SHA-256-Digest: CixKX5uutX0vH2gNT/7ne0iKgarw8llmMvDgaEqoE8Y=
+
+Name: com/microsoft/sqlserver/jdbc/CekTableEntry.class
+SHA-256-Digest: +HwwKtGM2shJWeKP2Alx8zJhkJq41itqx8olO9+3Ysk=
+
+Name: com/microsoft/sqlserver/jdbc/JDBCType$1.class
+SHA-256-Digest: PQyO/2HLv2BeiiJRBIl0mEGsMgXK0qaQERAvRbLralQ=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerConnection$SqlFedAuthInfo.
+ class
+SHA-256-Digest: 9m1jgHG6OEJcY+plQuDv13loDHvBTFWI1xgVqOqFupk=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerStatement$StmtExecOutParam
+ Handler.class
+SHA-256-Digest: vk1KX/7SKAPLo29B3/SHf3B68+712IJknRhTHweuxes=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerConnection$AzureSQLServerE
+ ndpoints.class
+SHA-256-Digest: AYGQGh7x2Lou4pdSe1deetwMRNjTmvqEVeOlKyHJGVU=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerDataSourceObjectFactory.cl
+ ass
+SHA-256-Digest: rDa3uK19cRmhHQ6uOs+iW8XF2c5L3YpQ4QYh6bKM5Zg=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/LinkedDeque$2.class
+SHA-256-Digest: kR5yHDgx4Xt1Vk1pqJVJQYWUkL4PhaA7sAaJWTISnEQ=
+
+Name: com/microsoft/sqlserver/jdbc/AttestationProtocol.class
+SHA-256-Digest: N58GHqFPC1YXnfOhFPMdvkKD6xd0MJ63zcBMVdVECKA=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerDataSource$SerializationPr
+ oxy.class
+SHA-256-Digest: P6rJqZTQXL8r8u1yx/20g6WXDj55WxznAkM5aYdX0bM=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerTokenIterator.class
+SHA-256-Digest: EdGLT831/rV9MZ77bYFz8FBcqenJc5kqnK8OUpDWvWY=
+
+Name: com/microsoft/sqlserver/jdbc/ParameterMetaDataCache.class
+SHA-256-Digest: lVDDQ6mLXTzgtb71Juau3diWO9jiyydluN80v8VyJJM=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerXAConnection.class
+SHA-256-Digest: gQgMUIE7iIooU+JQf/wHpn7k/umJliTYdTyRBUDV7dA=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerResource_ru.class
+SHA-256-Digest: PL6+s6nG+fmntDsHtbRM5CO0h2a1/q3vZG/dEfVkvyU=
+
+Name: com/microsoft/sqlserver/jdbc/StreamDone.class
+SHA-256-Digest: 3yqAF1f/hL59A0g1Q22jF5SNhKB0tYUZdIJc06FmiEY=
+
+Name: com/microsoft/sqlserver/jdbc/ColumnEncryptionVersion.class
+SHA-256-Digest: NN0Fx9K1ZerdmIy9KJROymlAOnyRUPo/ASDp7eusOEQ=
+
+Name: com/microsoft/sqlserver/jdbc/XMLTDSHeader.class
+SHA-256-Digest: aYuyqGc/rO6+5P1bci1ZdJ8CqA9JfYOvwwIBdL4gcLc=
+
+Name: com/microsoft/sqlserver/jdbc/TypeInfo$Builder$12.class
+SHA-256-Digest: ajFlcBV3USHxeOWRc6E6wjXJ/ZZ6WC7242fGfaFo8Qw=
+
+Name: com/microsoft/sqlserver/jdbc/IntColumnIdentityFilter.class
+SHA-256-Digest: Px+RQlwX3x0mAxY8FRkQe7FIDE/ak4OwejD9g5zuiBw=
+
+Name: com/microsoft/sqlserver/jdbc/TypeInfo.class
+SHA-256-Digest: ERPsX6DDhbnKp8fV5iguCZq7c8A9q5LdNuE6oL8pEug=
+
+Name: com/microsoft/sqlserver/jdbc/TypeInfo$Builder$6.class
+SHA-256-Digest: zu3zfAgnIJEe8mNlkLmneVNETyk5N07+74BvuE16qfE=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/ConcurrentLinkedHashMap
+ $BoundedEntryWeigher.class
+SHA-256-Digest: aEckVaxZH/2O/z2no7zVlfvKywnp9iq3OZIXdLDyO6g=
+
+Name: com/microsoft/sqlserver/jdbc/TDSChannel$ProxyInputStream.class
+SHA-256-Digest: NCRdioLskAhLCZ5VY5gW3xbOo8hnhaLpTO+JLr9ttRI=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerBlobOutputStream.class
+SHA-256-Digest: r8I0d/x+kTOUDi4nxnOi6BoKP2Hx2kHKbLGUrnYZ9gI=
+
+Name: com/microsoft/sqlserver/jdbc/ParameterUtils.class
+SHA-256-Digest: Vsu5H6aKamDsC1KqhPwEp5Nk7L54qN6ne9SIWgQoRJo=
+
+Name: com/microsoft/sqlserver/jdbc/ConfigurableRetryLogic$1.class
+SHA-256-Digest: Eco5h20wvtScaMx17kpAcgTJDTCdGIaVzqoRXsstMs8=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerPreparedStatement$PrepStmt
+ BatchExecCmd.class
+SHA-256-Digest: 3GE5Q6uvic9UbUG/dr9Hz/nvH5mu7lcquKwSG52KbVE=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerSpatialDatatype$1.class
+SHA-256-Digest: AqXmHZfa4v4HhP+qAsOBUbTQyDw+1U/csVFy1dopPIs=
+
+Name: com/microsoft/sqlserver/jdbc/CryptoCache.class
+SHA-256-Digest: 0XI8enQLF6nNSSDGVy+jsoYOMzgGLM9LAdZ+O2kYtq4=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerConnection$LogonCommand.cl
+ ass
+SHA-256-Digest: EfScVTombTvJUvnigTwOqcSRwKcc3AR/YkzAeGLMEqo=
+
+Name: com/microsoft/sqlserver/jdbc/BaseAttestationResponse.class
+SHA-256-Digest: 1Bp/ddC6vRVjjrJPThfx+FikWvi9V9T3EufKZK6sbho=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/ConcurrentLinkedHashMap
+ $DrainStatus$1.class
+SHA-256-Digest: inEKn+6lQdxQ05cg4IYS4AM2m6+h6bRO9t/g7Y69YZE=
+
+Name: com/microsoft/sqlserver/jdbc/SQLJdbcVersion.class
+SHA-256-Digest: a6KLGf4BkIlHdKShPCGhNrFDbaClOQCZMPdlAErDHmM=
+
+Name: com/microsoft/sqlserver/jdbc/DTV.class
+SHA-256-Digest: C8V5NSlQer3PNyOqjG026fXQdHuxkAKuqCfKtx2Ywu4=
+
+Name: com/microsoft/sqlserver/jdbc/Geometry.class
+SHA-256-Digest: FHK6AL720NmksYENeoHoP2gOjS2xRyaVTWgOFUtKjUQ=
+
+Name: com/microsoft/sqlserver/jdbc/JDBCType$NormalizationAE.class
+SHA-256-Digest: 5NN5gSHvM1N+2aivLNDecJ8hi7mcINDT3rssknFF43w=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerSavepoint.class
+SHA-256-Digest: BIunO196n5Wr11WaYXcu5+TwUvqDsZEg8Bkk+6SICjw=
+
+Name: com/microsoft/sqlserver/jdbc/TDSTokenHandler.class
+SHA-256-Digest: lbvYg9SBLJuRGy+JtAzsQCaSdlxLSiXmZgysZxJnmNI=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/ConcurrentLinkedHashMap
+ $Node.class
+SHA-256-Digest: rYMRSeo8XPZY5dVwBm9S44ycOwpiIfVSS1LU/4Y8L8Q=
+
+Name: com/microsoft/sqlserver/jdbc/NoneAttestationResponse.class
+SHA-256-Digest: 5E9R9kJrlQp/eM4y53GJ885xkAzO0XnwLxWNDrK8W+s=
+
+Name: com/microsoft/sqlserver/jdbc/UninterruptableTDSCommand.class
+SHA-256-Digest: cVQAA+SX64c63ZweOeFrdXbGrQbudDmVWllVdRTC2RQ=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerWarning.class
+SHA-256-Digest: zrjoCMjzqTPKXQU5a6j9SgP2/CZ1b6zWRU79pjDjL2Y=
+
+Name: com/microsoft/sqlserver/jdbc/EnclaveType.class
+SHA-256-Digest: s4dzPuun2KarHPBZg1aMwisYhz+cYyKtIfB7lD0rNf4=
+
+Name: com/microsoft/sqlserver/jdbc/TypeInfo$Builder$13.class
+SHA-256-Digest: WhKD608R1dQ4s1GeDGN/ap+qQr4evFziJWMYgVPxy4c=
+
+Name: com/microsoft/sqlserver/jdbc/Parameter$1.class
+SHA-256-Digest: 2/y/EuNOS6CLGLWMIkVT9gVa+J09bMAffNvkb8qslf4=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerResultSet$FetchBuffer$Fetc
+ hBufferTokenHandler.class
+SHA-256-Digest: zyJIotHE8eU4MXJPBhj926QOtjGW5+kg60J0cfowJBU=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerResultSet$FetchBuffer.clas
+ s
+SHA-256-Digest: E520i7RbZf8UvzaGle2KsWr8houHrUHqoVrMkcgbdDA=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/ConcurrentLinkedHashMap
+ $DrainStatus$3.class
+SHA-256-Digest: 3EubO6o7gn8KJt25GKw/wkt864YxknlYCKXplNAw1cI=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerEncryptionType.class
+SHA-256-Digest: IvdyWbPH79pD9y+xI9haEQjHyWSI13KSLxCyICsgyvs=
+
+Name: com/microsoft/sqlserver/jdbc/CertificateDetails.class
+SHA-256-Digest: NmM9g9fLlkaunRFOotz3WRGWl2MEgt7XSTS2yAsWYAo=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerDriverStringProperty.class
+SHA-256-Digest: sUELOoJlU5aRTEAB3hSBbKvhXD13J0D/2tJnPls0+1A=
+
+Name: com/microsoft/sqlserver/jdbc/ReconnectListener.class
+SHA-256-Digest: h6pprdK1DOHs04ykk2adfCe2p9PE8w1UvqRsTDhXHwY=
+
+Name: com/microsoft/sqlserver/jdbc/SocketFinder$1.class
+SHA-256-Digest: Gxhfl9XL3c9v/6i0MF18hQD2poPvrniBTs73evHOogE=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerVSMEnclaveProvider.class
+SHA-256-Digest: pMhWz2X1/aejcOJzcCg/HJWUILwNnjwGQpBzuIyETv8=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerXADataSource$Serialization
+ Proxy.class
+SHA-256-Digest: 9mAkM5g3Ark85PhJY26I8jNT44hqrxacxscIl2bVWB8=
+
+Name: com/microsoft/sqlserver/jdbc/SSPIAuthentication$RealmValidator.c
+ lass
+SHA-256-Digest: IIDy9cVoWseVT93re4yz2RSs6FNSlVEjn/ozyQJMvkw=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerEncryptionAlgorithmFactory
+ .class
+SHA-256-Digest: +tZft0t/75JhhSUUZG89ubHMfmsmp5xoCaXKz4VxQPU=
+
+Name: com/microsoft/sqlserver/jdbc/VSMAttestationResponse.class
+SHA-256-Digest: jBWpDu7guqZ4lAAVW4htLxoN0aU7ldn954Spw2q6qY0=
+
+Name: com/microsoft/sqlserver/jdbc/AASAttestationResponse.class
+SHA-256-Digest: Vm/pvjYEv+P/Pz+LuBEMQGjsilYpm8BA9s3uCYkMhfc=
+
+Name: com/microsoft/sqlserver/jdbc/ParsedSQLCacheItem.class
+SHA-256-Digest: HooO6r8OPCwsJAHWpjnG4SEL33h9+q+7+ES/3ZPXdDA=
+
+Name: com/microsoft/sqlserver/jdbc/SqlAuthentication.class
+SHA-256-Digest: j8AxjBiuj9aj0NiSqgwwNK8V+7/Bdftawa73RkGQbOE=
+
+Name: com/microsoft/sqlserver/jdbc/TypeInfo$Builder$8.class
+SHA-256-Digest: cZDhZPdsUj23W33P8EZzeb73oc3isSx+2hSHtLUvBhM=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerResultSet$CursorFetchComma
+ nd.class
+SHA-256-Digest: 1ujicullcmW5VBEQ/BHQ7/dh2LBd8D+XFlyxekxOIfA=
+
+Name: com/microsoft/sqlserver/jdbc/TVP$MPIState.class
+SHA-256-Digest: 6m9sjd6ZM/yQezR7pBtUSB+8m+x+FIjD35paSoX7l/s=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/ConcurrentLinkedHashMap
+ $Values.class
+SHA-256-Digest: czkZj8FYAUX2fb4O7epq8QeDEKyGUvOF/9EIMbIc1fg=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/Weigher.class
+SHA-256-Digest: bhOVP6MQcKVcl7Xpi+Rg8vFWrDj0dFswYYNyzdfz/fk=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerDataColumn.class
+SHA-256-Digest: OKDNevLkLuXrreK3mrZ6ORBpspBi1RvOjjbfmRFnhoU=
+
+Name: com/microsoft/sqlserver/jdbc/StreamRetValue.class
+SHA-256-Digest: VLGf4n2rO8/jo8o8NqorX2D7ywDAp6gLkBdKWCM7uEg=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerResultSet$1ServerCursorIni
+ tializer.class
+SHA-256-Digest: GlhyUodn33RyHMcLt0ryA2bE4Mh/qHPkqxSXCh6xO/g=
+
+Name: com/microsoft/sqlserver/jdbc/sqlVariantProbBytes.class
+SHA-256-Digest: F733ZfebYmGfZFVyIsIAHyOvkaa3PSoyrLC20fumQCM=
+
+Name: com/microsoft/sqlserver/jdbc/JaasConfiguration.class
+SHA-256-Digest: XYkCr+67OYued+bGLM+JVWV8J00JlOUd5BcTnjzLoHY=
+
+Name: com/microsoft/sqlserver/jdbc/KeyStoreAuthentication.class
+SHA-256-Digest: Q4ntOwKnOW/b5UREOvziUQGgyg59YHPfDhNmppaF1xM=
+
+Name: com/microsoft/sqlserver/jdbc/ISQLServerResultSetMetaData.class
+SHA-256-Digest: xDLN4g6PXyY98j/aGbS4mk/utmWqRLy0yFnD+PYAnuY=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerPreparedStatement$1.class
+SHA-256-Digest: s7wYnRrQzcaFY/Y8wdZWkECuO+wmXX7nu7C2kJzv7ts=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/ConcurrentLinkedHashMap
+ $DiscardingQueue.class
+SHA-256-Digest: W/VQBKIdEskp346/6RHWd6Xx6/xWBPAE7H4lyf2rVeU=
+
+Name: com/microsoft/sqlserver/jdbc/DTV$SendByRPCOp.class
+SHA-256-Digest: HsYClVt3h9qde61XDtqDl9DVCnmJz7wAznjJYBjVSuI=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerResource_zh_TW.class
+SHA-256-Digest: eoaebRX4TBKAwv2GJsQDXYsRiK5/4TufTUV0baET+Gk=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerBulkCopy$1InsertBulk.class
+SHA-256-Digest: cMDmjdoneKJykAuncxGNi6mJ+9qCuVhvZWDFtL1WPqc=
+
+Name: com/microsoft/sqlserver/jdbc/FedAuthDllInfo.class
+SHA-256-Digest: BwE4AAnqZ4BG7rrJUG6Z5v+57uQ8lVUiy5GsxHYAzxY=
+
+Name: com/microsoft/sqlserver/jdbc/TypeInfo$Builder$9.class
+SHA-256-Digest: w1qf2YJfTFnzPkTGqBTD1Rf8oK8ww+Qp7PMc8DfidL8=
+
+Name: com/microsoft/sqlserver/jdbc/SqlVariant.class
+SHA-256-Digest: /izziOAsKkUPtih07HNcRG2yTle6/mFSdtt4kFzhADU=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerResultSet$1DeleteRowRPC.cl
+ ass
+SHA-256-Digest: tDSjhGiwgYlgOW5PQjdooigqW+a1hrW457fbhb+gRM8=
+
+Name: com/microsoft/sqlserver/jdbc/TDSType.class
+SHA-256-Digest: 930PwGgj5/sjfKDl55r8mQEb/nFX3Y6mfnWmlFLsi4w=
+
+Name: com/microsoft/sqlserver/jdbc/spatialdatatypes/Shape.class
+SHA-256-Digest: sAfW/9z/z6rJb/+7o6rsdMpPyq+xo1hp9UJHD2NylWg=
+
+Name: com/microsoft/sqlserver/jdbc/spatialdatatypes/WKBPoint.class
+SHA-256-Digest: lvFfAkXj0YqlY653K+8ll+nrXT9rB9ZeYiGtZdn0/70=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerStatement$1NextResult.clas
+ s
+SHA-256-Digest: 6U+ftPAE8koXkTI8O0l0RHTBOSfrKqWNWQejO/fSIL4=
+
+Name: com/microsoft/sqlserver/jdbc/TDSChannel$SSLHandshakeInputStream.
+ class
+SHA-256-Digest: if8EFHnmv1ksindqssnMgtHWqen+vuMjb+J3RvfFTS0=
+
+Name: com/microsoft/sqlserver/jdbc/dns/DNSRecordSRV.class
+SHA-256-Digest: 45UvlMrzgf9WtvJiqwgBbdcql7MmWJd8dKxPMiRWMGg=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerNoneEnclaveProvider.class
+SHA-256-Digest: fQv/uMO/JgQi3wJgtyi4vBcWCMrDkSAXclqQ0kzCNCc=
+
+Name: com/microsoft/sqlserver/jdbc/Parameter.class
+SHA-256-Digest: JzrC5C4CDWcxyy0gmt5lcAAsLfkCXUTEiPViP4K17TA=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerXAResource.class
+SHA-256-Digest: 7bnueOVfO9zAqkIIEcxfqg3SQg8JWd7LqR0YizzQQGw=
+
+Name: com/microsoft/sqlserver/jdbc/TDSCommand.class
+SHA-256-Digest: pRFwN2Da/pwPMmc9nl9KB3ucoaMEV67S9Gy0KxE7mWg=
+
+Name: com/microsoft/sqlserver/jdbc/XAReturnValue.class
+SHA-256-Digest: Wm2Fr9ib3sv0tfU6QWgTtph8Asg3kLEBuu03gDBxdlk=
+
+Name: com/microsoft/sqlserver/jdbc/TypeInfo$Builder$Strategy.class
+SHA-256-Digest: GH++h+k0plk2IQHZR43+stWBTYeb/D+2N4KfmAKaT9U=
+
+Name: com/microsoft/sqlserver/jdbc/SSType$Category.class
+SHA-256-Digest: yyTht1IayfZRgCJ6n+2XhjzE5epySShoauPmDuFjnNE=
+
+Name: com/microsoft/sqlserver/jdbc/UDTTDSHeader.class
+SHA-256-Digest: RiOL5OQQyEb5aCLqUBKo/yu20sMqcJd3LUPD4lpOzgM=
+
+Name: com/microsoft/sqlserver/jdbc/ActivityId.class
+SHA-256-Digest: Z9ozdgpsODoOLXaBh9YyhxMY+16kTi4xXrE6MaR7j6c=
+
+Name: com/microsoft/sqlserver/jdbc/KeyVaultCustomCredentialPolicy.clas
+ s
+SHA-256-Digest: NaHJQz2m6HdOBnsyL7ymMmoQqqXXTirzckknrBSY58w=
+
+Name: com/microsoft/sqlserver/jdbc/dataclassification/SensitivityClass
+ ification$SensitivityRank.class
+SHA-256-Digest: lu6wRj9lwvyx+X/rKMoBgbPNhOyQGgKOuzsrIsSCxq8=
+
+Name: com/microsoft/sqlserver/jdbc/KeyVaultHttpPipelineBuilder.class
+SHA-256-Digest: 1zcKRaEWsCAiW+8AxPuUGFXPLPTJDFXWO6lCvBtJSz4=
+
+Name: com/microsoft/sqlserver/jdbc/TypeInfo$Builder$14.class
+SHA-256-Digest: zr+FtoIwmyMSswdN6FXGJSUMrI8kPvifUeaguc8MhnY=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerBulkCopyOptions.class
+SHA-256-Digest: dmCvolP2Kk5c9njnGj9U7tv/IuvaRgCJ8FtHGsUSV1g=
+
+Name: com/microsoft/sqlserver/jdbc/PrepareMethod.class
+SHA-256-Digest: WRd3Tocx1N0qnL1MzHW4bC7hQL8/3BLuav4UPvP+w2o=
+
+Name: com/microsoft/sqlserver/jdbc/SocketConnector.class
+SHA-256-Digest: BJvxGNzW0zb4KGTqAweg5uNuhDJs48oKTsJb1o4CNiA=
+
+Name: com/microsoft/sqlserver/jdbc/TVPType.class
+SHA-256-Digest: CLNRGLg54UFnwhiMQWqMj7hrKKd6+261+F8dVZG9q0U=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/LinkedDeque$1.class
+SHA-256-Digest: VwFo5sWlCb81U+S3e3L+foocMEfTvKbjcsljH8vyw9E=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerDataTable.class
+SHA-256-Digest: TpNB1nlCt1zAF5IdW8oV38gf9JZ38o94mv5RZijbo3U=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerDriverPropertyInfo.class
+SHA-256-Digest: XSRKOGXLSx/P7o+TAP6gmrhUKsHpA5fdbGXpvx9n5DY=
+
+Name: com/microsoft/sqlserver/jdbc/EnclaveCacheEntry.class
+SHA-256-Digest: 456+/fZQZY/0cg2FWFoY4j6/iToiV/qVn3Q3QhjaIDc=
+
+Name: com/microsoft/sqlserver/jdbc/ISQLServerCallableStatement.class
+SHA-256-Digest: UrkitmSXc5MuSeBwQGSb+baJ+9efcqdN1QJY9DKl0mM=
+
+Name: com/microsoft/sqlserver/jdbc/Geography.class
+SHA-256-Digest: A623xR2f47w02a0hYDVVHUoQPYG4vzeyIVQwQlE9WuE=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerResultSet$1.class
+SHA-256-Digest: mpkNZ6YU50GgxxKKr2xJpg1jPwuxmMgUyJfJo1WAiXU=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerBlob.class
+SHA-256-Digest: t+0x0VrOaVaWFJQ3V7Ah6na/1hPkP+2YQD/5bmI3gCw=
+
+Name: microsoft/sql/Vector.class
+SHA-256-Digest: XgXLjRGaT8pjsBDySMqvi1myeBAY8tunK8kDZ23AIrY=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/ConcurrentLinkedHashMap
+ $DiscardingListener.class
+SHA-256-Digest: GuwsU0HkbWsbHIXeejSeOvkEPmc2F7jc/uR1a3Lqta0=
+
+Name: com/microsoft/sqlserver/jdbc/AppDTVImpl.class
+SHA-256-Digest: 0uUIu7ssGeSlu60xSHk9OHYy+OmFzx12O7nBgzBca0I=
+
+Name: com/microsoft/sqlserver/jdbc/AuthenticationJNI.class
+SHA-256-Digest: 3Bf7j9L5uHEEqqmbkCkuhd3887+Mx/YGjmrHkJ7r0EQ=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerDatabaseMetaData$HandleAss
+ ociation.class
+SHA-256-Digest: btIsmZBa0bsWIfJaV7X0qu0E2osqcBsEcVEufU3GLSE=
+
+Name: com/microsoft/sqlserver/jdbc/SecureStringUtil.class
+SHA-256-Digest: gKCmhKfugkHh3eWmKI/BBJ0o5BORNQyb7fpmAJAbHZg=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerMSAL4JUtils.class
+SHA-256-Digest: UX6GM5p/AsuAic+AgH+4xWLr/swROEgvPkIYNmxKkDg=
+
+Name: com/microsoft/sqlserver/jdbc/dns/DNSKerberosLocator.class
+SHA-256-Digest: rWbF1bULZM5uICaExe6m0Ft4mCYETIl8MnmMI/NOvSQ=
+
+Name: com/microsoft/sqlserver/jdbc/StreamSSPI.class
+SHA-256-Digest: TVHCVTUXHdFTmwcl6+VEHXDVuKAgfaM2mM1At7EG9cU=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/ConcurrentLinkedHashMap
+ $EntrySet.class
+SHA-256-Digest: JrgZAMc7Re2fwev0zgn+nHZdn9WgxJ0RdcHmW6MaH2Q=
+
+Name: com/microsoft/sqlserver/jdbc/TypeInfo$Builder$17.class
+SHA-256-Digest: V82VQPs31h3jthe9SByfWDyiUCrArFVuRTy9gXpCOfE=
+
+Name: com/microsoft/sqlserver/jdbc/CryptoMetadata.class
+SHA-256-Digest: G2xB9idfWp+ei8vOgHzoPSjrojqC4o2GazmcWLWwq0Y=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerBulkBatchInsertRecord.clas
+ s
+SHA-256-Digest: wlVgLWGCWkQkspbNVXFV8nzRuOiprluQF2QTNqerILk=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerColumnEncryptionAzureKeyVa
+ ultProvider.class
+SHA-256-Digest: G+jhwpIq/t7Lq414rJUACbbLZXzEUElaFY+NyF+0YCo=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/Weighers$SetWeigher.cla
+ ss
+SHA-256-Digest: XR1u4Ep7Gx1LXXsnYX3Y5SBqar9F1TTjeUH6kaS3ehI=
+
+Name: com/microsoft/sqlserver/jdbc/PermissiveX509TrustManager.class
+SHA-256-Digest: euIGCFofaOD/VnsdDD+6rC+M7LIWLdIgNihxBfDq7NU=
+
+Name: com/microsoft/sqlserver/jdbc/PerformanceActivity.class
+SHA-256-Digest: mY442zi5iXrA5X4fcDRE75dfLI36jSO9gcgSM068MrI=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerSymmetricKeyCache.class
+SHA-256-Digest: ZCAA/Wq2E4loRPyuJohCpaDZi6RfdoXEz3TG25trLf4=
+
+Name: com/microsoft/sqlserver/jdbc/ColumnFilter.class
+SHA-256-Digest: QmAcfG+2o57H0CMaPLaGB4tnYTPwCgVtTugL0YTW9jw=
+
+Name: com/microsoft/sqlserver/jdbc/SQLCollation$SortOrder.class
+SHA-256-Digest: NLyy1Y66Z4AYgVqDB3tkWAUPh0jP6TdPjKbC4ipR9sc=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerConnectionPoolDataSource$S
+ erializationProxy.class
+SHA-256-Digest: MIopooJ51gJ15nWd+5jIB56ptchDdsFWTvtQdOzQtlQ=
+
+Name: com/microsoft/sqlserver/jdbc/Parameter$GetTypeDefinitionOp.class
+SHA-256-Digest: jVk8kSet1O9VWWYsRltehprHK2L/O4um/Up7ziFf7zo=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerResource_de.class
+SHA-256-Digest: l+NfgAR2NJN5u0889VTXN5Kk+FqHGD15XrxRxmfGwuM=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerParameterMetaData$QueryMet
+ a.class
+SHA-256-Digest: RpeAGPUVwq5HtbkwkTOo939SkK8z6c2pnkEA/9UB1I4=
+
+Name: com/microsoft/sqlserver/jdbc/SQLCollation$WindowsLocale.class
+SHA-256-Digest: +0//ODemI34beqUmbTpvOwBK4eAyT2MFlryWPbAivBE=
+
+Name: mssql/googlecode/cityhash/CityHash.class
+SHA-256-Digest: eD7r2X+X3MP1VxeKQnDkVLjdH86NGsdyneCXHM4suDI=
+
+Name: com/microsoft/sqlserver/jdbc/AsciiFilteredUnicodeInputStream.cla
+ ss
+SHA-256-Digest: OgTKr0cJlUy5N5ehFIj4JfTRN0CR1x3A6dCCy8zWm8U=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerSymmetricKey.class
+SHA-256-Digest: qYSbcWafd55AAkW2XEQu8sHcOdgE3yBL/5+kH60tyKw=
+
+Name: com/microsoft/sqlserver/jdbc/ScopeTokenCache.class
+SHA-256-Digest: oMNwaXFkFWJ9Sj8IjJ8oMu036XXKLiFlSgDgs0Xy92o=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/ConcurrentLinkedHashMap
+ $ValueIterator.class
+SHA-256-Digest: Ppcn8XLybZ7kBaekHbZnDBp1X1WpbhizBW1yDHVOBGo=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/ConcurrentLinkedHashMap
+ $SerializationProxy.class
+SHA-256-Digest: t7BWet03bK8lGMzZWuLuy2yKwxdn980h0ANkG0hFQdM=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/Weighers$EntryWeigherVi
+ ew.class
+SHA-256-Digest: un5Tzeo9LceS6jACyQLOUPnUh3ChZw2afH4xoTsrFks=
+
+Name: com/microsoft/sqlserver/jdbc/DataTypeFilter.class
+SHA-256-Digest: Oq5HvLP6r0FI9Ze8kN4T0oWEt11T4LiRKE2RoJqNHxc=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/Weighers$CollectionWeig
+ her.class
+SHA-256-Digest: lrf+wSRYqKIGiEnHz6P2XIJfZkszJYif5YauyszX+lE=
+
+Name: com/microsoft/sqlserver/jdbc/TDSTimeoutTask.class
+SHA-256-Digest: 3RB8+RpD923HNwmk33q9JXC9ElOQ4HIMZ8NprzH+9eA=
+
+Name: com/microsoft/sqlserver/jdbc/TDSChannel$ProxySocket.class
+SHA-256-Digest: m1ZJi3SVYz6+kawhsfpaexWE0P1WvfJt/j8XOGI/kDs=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerResource_ja.class
+SHA-256-Digest: Hjz808ci79FiotMhIGOfZkDi+s+uqmLxHF0qtuUsgik=
+
+Name: com/microsoft/sqlserver/jdbc/StringUtils.class
+SHA-256-Digest: AZbGayLW02lP7wOEZmrM9v8edFsj0VMn9T6KuVCQOoI=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerXADataSource.class
+SHA-256-Digest: H2y+Qbt4C2P2oUpJP5Q2EPCMBQ31qv4fCI7fdHnoeTI=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerConnection$1LogonProcessor
+ .class
+SHA-256-Digest: cBqLfNA5VWJIe07KR9votOY7Aoo+kQDm6UY9RLw+UTs=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/ConcurrentLinkedHashMap
+ $Builder.class
+SHA-256-Digest: f5WEkPnsCQIOOCr0jI/Q4etsSoRao3a4PLfdEZA8erg=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerBulkCopy$ColumnOrderHint.c
+ lass
+SHA-256-Digest: FuVX0kHRAWhHqkfyAWI5/wQR4joFuIUo5FW/IlUQC30=
+
+Name: com/microsoft/sqlserver/jdbc/TVP$1.class
+SHA-256-Digest: JBli4j0FZzOK1Uy08bjiIfUJWcwVFvJc3QIsb4PekM0=
+
+Name: com/microsoft/sqlserver/jdbc/TypeInfo$Builder$18.class
+SHA-256-Digest: 4jtSwxURuM9gazZnrecN9bx0+UTus0TCNxjIYIwo36w=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerColumnEncryptionJavaKeySto
+ reProvider.class
+SHA-256-Digest: 011TMuU/vgeuqVWAxW71ZO18kSy34weZ2A6emAtM9ZM=
+
+Name: com/microsoft/sqlserver/jdbc/SSType$GetterConversion.class
+SHA-256-Digest: iozGwwux5L7JHTyjy7HtZwlgo6Nag/6yJSPTNhRNRKk=
+
+Name: com/microsoft/sqlserver/jdbc/NTLMAuthentication$NTLMContext.clas
+ s
+SHA-256-Digest: pWobaCKd/y/Aat2giAi5Wsrs3rTgnqSFhBKaQR0pwLU=
+
+Name: com/microsoft/sqlserver/jdbc/SimpleInputStream.class
+SHA-256-Digest: TG46k8ZgR0d+gVZqGrMPQnobXhOgeN2XSjvoIQ/bmd0=
+
+Name: com/microsoft/sqlserver/jdbc/KerbAuthentication$1.class
+SHA-256-Digest: 76C5rECRlle6tgV/vrnd1XJZ66vqlf93Igzmlw1egak=
+
+Name: com/microsoft/sqlserver/jdbc/IntColumnIdentityFilter$1.class
+SHA-256-Digest: 5eiIvLp1Pnn/mjt/hjVMNztvONoWXJemJeeCEJE2iFo=
+
+Name: com/microsoft/sqlserver/jdbc/ISQLServerBulkRecord.class
+SHA-256-Digest: ueVfifUpGJukwsYcLQykxqQ0zBLC8Af6TR0CjkVUe+E=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerColumnEncryptionKeyStorePr
+ ovider.class
+SHA-256-Digest: AA9Ea3rygigIbogOkljKnyhSKnY9fzEb3MP0+yYamfA=
+
+Name: com/microsoft/sqlserver/jdbc/KerbAuthentication.class
+SHA-256-Digest: NYHDzKERlwCGO/S1MFqQxIZFue7KJtUC3kNo/DNBoQE=
+
+Name: com/microsoft/sqlserver/jdbc/ISQLServerDataSource.class
+SHA-256-Digest: Jbyu4AuMPyDxGTMndQs2gRbocDywVzI8/L8lT8bg1/8=
+
+Name: mssql/googlecode/concurrentlinkedhashmap/Weighers$SingletonEntry
+ Weigher.class
+SHA-256-Digest: 7yy2F3CZuKLgXxS0OiBxKtDMTuDKULmYVi39iaDDe1A=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerAASEnclaveProvider.class
+SHA-256-Digest: n8B6Yb0xPGpO9QEcoxiobONZ92sZGKbNCtNjsoswcbE=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerParser.class
+SHA-256-Digest: S0glFZqIe8uors4tC10gLnH4eUyPASRV7xntpk7IkpM=
+
+Name: com/microsoft/sqlserver/jdbc/SQLServerConnection$ActiveDirectory
+ Authentication.class
+SHA-256-Digest: U8UdrWL8gnJjy5WWYSqb/Oy/peUIqCfSVDDvolddWMc=
+

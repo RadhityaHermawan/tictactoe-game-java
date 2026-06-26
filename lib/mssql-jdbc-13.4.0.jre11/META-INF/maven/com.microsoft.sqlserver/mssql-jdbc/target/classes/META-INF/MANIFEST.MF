@@ -1,0 +1,19 @@
+Manifest-Version: 1.0
+Bnd-LastModified: 1782475537084
+Build-Jdk-Spec: 25
+Bundle-Activator: com.microsoft.sqlserver.jdbc.osgi.Activator
+Bundle-Description: Microsoft JDBC Driver for SQL Server.
+Bundle-License: http://www.opensource.org/licenses/mit-license.php
+Bundle-ManifestVersion: 2
+Bundle-Name: Microsoft JDBC Driver for SQL Server
+Bundle-SymbolicName: com.microsoft.sqlserver.mssql-jdbc
+Bundle-Vendor: Microsoft Corporation
+Bundle-Version: 13.4.0.jre25
+Created-By: Apache Maven Bundle Plugin
+Export-Package: com.microsoft.sqlserver.jdbc;version="13.4.0",com.micros
+ oft.sqlserver.jdbc.dataclassification;version="13.4.0",com.microsoft.sq
+ lserver.jdbc.osgi;version="13.4.0",microsoft.sql;version="13.4.0"
+Import-Package: com.ibm.security.auth.module;resolution:=optional,com.mi
+ crosoft.sqlserver.jdbc.osgi,com.sun.security.auth.module;resolution:=op
+ tional,jdk.net;resolution:=optional
+Tool: Bnd-5.1.1.202006162103
